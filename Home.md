@@ -15,7 +15,7 @@ The Super Gemstone Plugin brings a unique, feature-packed gemstone system to Min
 - [Getting Started](Getting-Started)
 - [Gemstone Types & Abilities](Gemstone-Types-and-Abilities)
 - [Super Gemstone](Super-Gemstone)
-- [Bound Gemstone Tokens](Bound-Gemstone-Tokens)
+- [Gemstone Binders](Gemstone-Binders)
 - [Crafting Recipes](Crafting-Recipes)
 - [Configuration & Permissions](Configuration-and-Permissions)
 - [Commands & Admin Tools](Commands-and-Admin-Tools)
