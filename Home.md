@@ -21,7 +21,6 @@ The Super Gemstone Plugin brings a unique, feature-packed gemstone system to Min
 - [Commands & Admin Tools](Commands-and-Admin-Tools)
 - [Frequently Asked Questions](FAQ)
 - [Troubleshooting](Troubleshooting)
-- [Changelog](Changelog)
 
 ---
 
